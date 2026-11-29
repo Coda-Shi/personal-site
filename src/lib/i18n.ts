@@ -518,10 +518,10 @@ const zh: Partial<Dictionary> = {
         // Creative page's title give it.
         "构思 AI 原生推理游戏《亲爱的嫌疑人》，主导其创意愿景、美学方向、叙事与玩法设计、企划，以及设计系统建设。",
         "撰写约十万字游戏剧本，并统筹项目的制作、发行、融资与商务拓展。",
-        "《亲爱的嫌疑人》获 2026 indiePlay 中国独立游戏大赛「最佳AI游戏作品」奖。",
+        "《亲爱的嫌疑人》获 2026 indiePlay 中国独立游戏大赛「最佳AI游戏作品」奖（700 余部报名，5 部入围）。",
         // The competition by its official name, as its own site writes it;
-        // never the track (TENCENT in content.ts).
-        "《亲爱的嫌疑人》获 2026 腾讯游戏创作大赛「最佳AI原生游戏奖」与「最佳智能NPC设计奖」。",
+        // the track named again since 2026-11-29 (TENCENT in content.ts).
+        "《亲爱的嫌疑人》获 2026 腾讯游戏创作大赛 AI 游戏赛道「最佳AI原生游戏奖」与「最佳智能NPC设计奖」（赛道 360 部投稿；后者仅设 2 席）。",
         // Invited, not yet held: change to the past once the forum has taken place.
         "受邀参加 2026 腾讯游戏创作大赛初光 AI 游戏论坛（武汉，11 月 26 日）的 AI 游戏创作者圆桌对谈，主持人许怡然。",
       ],
