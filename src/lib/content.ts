@@ -241,9 +241,11 @@ export const INDIEPLAY = {
  * as the studio site's AWARDS[] (data/press.ts in its repo) and the studio's
  * laurel files.
  *
- * 🔴 **The track is never named.** It was on the finalist laurel and in the CV;
- * since the win the owner has it out of every public line (2026-11-27). Link
- * to /awards2026, not the track's own page.
+ * The track: the owner had it out of every public line on 2026-11-27 and let
+ * it back on 2026-11-29, so the CV line can say how scarce the wins are (360
+ * entries in the AI Games track; Best Intelligent NPC Design has two places).
+ * The laurels still leave it off: they stay the minimal bone mark (D52, D53).
+ * Link to /awards2026, not the track's own page.
  *
  * Not the GWB Game Awards on gameinstitute.tencent.com, where the Chinese
  * site's 英 link goes: that is the institute's international competition, with
@@ -557,8 +559,8 @@ export const TRACKS: Track[] = [
           "Co-founded a remote independent game studio and manages all eight team members across creative and production functions.",
           "Conceived DEAR SUSPECT, an AI-native deduction game, and leads its creative vision, aesthetic direction, narrative and gameplay design, planning, and design-system development.",
           "Wrote approximately 100,000 Chinese characters of game script and owns the project's production, publishing, financing, and business-development workstreams.",
-          "DEAR SUSPECT won Best AI Games at the 2026 indiePlay China Independent Game Awards.",
-          "DEAR SUSPECT won Best AI-Native Game and Best Intelligent NPC Design at the Tencent Game Awards 2026.",
+          "DEAR SUSPECT won Best AI Games at the 2026 indiePlay China Independent Game Awards (700+ entries, 5 finalists).",
+          "DEAR SUSPECT won Best AI-Native Game and Best Intelligent NPC Design in the AI Games track of the Tencent Game Awards 2026 (360 entries; the latter has only two places).",
           "Invited to the AI game creators' roundtable at the Chuguang AI Game Forum (Tencent Game Awards 2026, Wuhan, 26 November), moderated by Alex Xu.",
         ],
       },
