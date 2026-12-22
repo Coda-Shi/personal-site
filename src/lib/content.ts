@@ -562,6 +562,7 @@ export const TRACKS: Track[] = [
           "DEAR SUSPECT won Best AI Games at the 2026 indiePlay China Independent Game Awards (700+ entries, 5 finalists).",
           "DEAR SUSPECT won Best AI-Native Game and Best Intelligent NPC Design in the AI Games track of the Tencent Game Awards 2026 (360 entries; the latter has only two places).",
           "Invited to the AI game creators' roundtable at the Chuguang AI Game Forum (Tencent Game Awards 2026, Wuhan, 26 November), moderated by Alex Xu.",
+          "Invited to judge the BOKE NEW WAVE AI Game Creation Competition (Boke Technology, 2026).",
         ],
       },
       {
