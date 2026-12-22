@@ -524,6 +524,9 @@ const zh: Partial<Dictionary> = {
         "《亲爱的嫌疑人》获 2026 腾讯游戏创作大赛 AI 游戏赛道「最佳AI原生游戏奖」与「最佳智能NPC设计奖」（赛道 360 部投稿；后者仅设 2 席）。",
         // Invited, not yet held: change to the past once the forum has taken place.
         "受邀参加 2026 腾讯游戏创作大赛初光 AI 游戏论坛（武汉，11 月 26 日）的 AI 游戏创作者圆桌对谈，主持人许怡然。",
+        // Boke's own name for the contest (boke.com news, 2026-11-18); press
+        // around the December expo calls it 「AI游戏设计开发大赛」.
+        "受邀担任波克科技「BOKE NEW WAVE」AI 游戏创作大赛评委（2026）。",
       ],
     },
     "hot-sound": {
